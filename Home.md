@@ -1,0 +1,1 @@
+RealistikPanel is a modern admin panel for osu! private servers. It's purpose is to provide a good looking Ripple Admin Panel alternative with extra features. 
